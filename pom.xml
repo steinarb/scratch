@@ -34,7 +34,7 @@
         <hk2.version>${jersey.version}</hk2.version>
         <hk2.osgi-resource-locator.version>3.0.0</hk2.osgi-resource-locator.version> <!-- jersey-common 2.27 requires osgi-resource-locator version < 2 -->
         <jakarta.ws.rs-api.version>4.0.0</jakarta.ws.rs-api.version>
-        <xml.bind-api.version>2.3.2</xml.bind-api.version>
+        <xml.bind-api.version>4.0.5</xml.bind-api.version>
         <jakarta.annotation-api.version>3.0.0</jakarta.annotation-api.version>
         <activation-api.version>2.1.4</activation-api.version>
         <jakarta.validation-api>3.1.1</jakarta.validation-api>
