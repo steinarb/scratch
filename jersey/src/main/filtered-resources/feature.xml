@@ -17,6 +17,6 @@
         <bundle start-level="80">mvn:org.glassfish.jersey.ext/jersey-entity-filtering/${jersey.version}</bundle>
         <bundle start-level="80">mvn:jakarta.xml.bind/jakarta.xml.bind-api/${xml.bind-api.version}</bundle>
         <bundle start-level="80">mvn:jakarta.activation/jakarta.activation-api/${activation-api.version}</bundle>
-        <bundle start-level="80">mvn:jakarta.validation/jakarta.validation-api/${javax.validation}</bundle>
+        <bundle start-level="80">mvn:jakarta.validation/jakarta.validation-api/${jakarta.validation-api}</bundle>
     </feature>
 </features>
